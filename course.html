@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>University Website Design</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css">
+</head>
+<body>
+    <section class="sub-header">
+        <nav>
+            <a href="index.html"><img src="images/logo.png"></a>
+            <div class="nav-links" id="navLinks">
+                <i class="fa fa-times" aria-hidden="true" onclick="hideMenu()"></i>
+                <ul>
+                    <li><a href="index.html">HOME</a></li>
+                    <li><a href="about.html">ABOUT</a></li>
+                    <li><a href="course.html">COURSE</a></li>
+                    <li><a href="blog.html">BLOG</a></li>
+                    <li><a href="contact.html">CONTACT</a></li>
+                </ul>
+            </div>
+                <i class="fa fa-bars" onclick="showMenu()"></i>
+        </nav>
+        <h1>Our Courses</h1>
+    </section>
+<!--- Course Content ---->
+    <section class="course">
+        <h1>Courses We Offer</h1>
+        <p>Explore our wide range of courses designed to help you achieve your academic and career goals.</p>
+        <div class="row">
+            <div class="course-col">
+                <h3>Intermediate</h3>
+                <p>Our intermediate courses provide a solid foundation in various subjects, preparing students for advanced studies and career opportunities.</p>
+            </div>
+            <div class="course-col">
+                <h3>Degree</h3>
+                <p>Our degree programs are designed to equip students with in-depth knowledge and practical skills in their chosen fields, fostering critical thinking and innovation.</p> 
+            </div>
+            <div class="course-col">
+                <h3>Post Graduate</h3>
+                <p>Our postgraduate courses offer advanced education and research opportunities, enabling students to specialize in their areas of interest and contribute to their fields.</p> 
+            </div>
+            </div>
+    </section>
+
+<!---- Facilities ---->
+    <section class="facilities">
+        <h1>Our Facilities</h1>
+        <p>We provide top-notch facilities to enhance your learning experience and support your academic journey.</p>
+        <div class="row">
+            <div class="facilities-col">
+                <img src="images/library.png" alt="">
+                <h3>World Class Library</h3>
+                <p>Our library offers an extensive collection of books, journals, and digital resources.</p>
+            </div>
+            <div class="facilities-col">
+                <img src="images/basketball.png" alt="">
+                <h3>Largest Play Ground</h3>
+                <p>Our playground is equipped with modern sports facilities to promote physical fitness and team spirit among students.</p>
+            </div>
+            <div class="facilities-col">
+                <img src="images/cafeteria.png" alt="">
+                <h3>Tasty and Healthy Food</h3>
+                <p>Our cafeteria serves a variety of nutritious and delicious meals to keep you energized throughout the day.</p>
+            </div>
+        </div>
+    </section>
+
+
+<!---- Footer ---->
+    <section class="footer">
+        <h4>About Us</h4>
+        <p>We are committed to providing quality education and fostering a supportive learning environment for all our students.</p>
+        <div class="icons">
+            <i class="fa fa-facebook" aria-hidden="true"></i>
+            <i class="fa fa-twitter" aria-hidden="true"></i>
+            <i class="fa fa-instagram" aria-hidden="true"></i>
+            <i class="fa fa-linkedin" aria-hidden="true"></i>
+        </div>
+    </section>
+
+
+
+<!---- JavaScript for Toggle Menu ---->
+<script>
+    var navLinks = document.getElementById("navLinks");
+    function showMenu(){
+        navLinks.style.right = "0";
+    }
+    function hideMenu(){
+        navLinks.style.right = "-200px";
+    }
+</script>
+</body>
+</html>
